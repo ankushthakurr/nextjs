@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Graphic with the headline MLB Lockout Begins and a pulse line, illustrating the December 2, 2026 baseball work stoppage over a salary cap">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1c0f08"/><stop offset="1" stop-color="#9a3412"/></linearGradient>
+<radialGradient id="r" cx="0.85" cy="0.3" r="0.6"><stop offset="0" stop-color="#fb923c" stop-opacity="0.45"/><stop offset="1" stop-color="#fb923c" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<rect width="1200" height="630" fill="url(#r)"/>
+<circle cx="821" cy="410" r="170" fill="none" stroke="#fb923c" stroke-opacity="0.13" stroke-width="3.6"/><circle cx="1161" cy="552" r="210" fill="none" stroke="#fb923c" stroke-opacity="0.33" stroke-width="1.9"/><circle cx="824" cy="308" r="47" fill="none" stroke="#fb923c" stroke-opacity="0.19" stroke-width="2.3"/><circle cx="1040" cy="383" r="241" fill="none" stroke="#fb923c" stroke-opacity="0.32" stroke-width="2.9"/><circle cx="1085" cy="390" r="58" fill="none" stroke="#fb923c" stroke-opacity="0.18" stroke-width="3.3"/><circle cx="1213" cy="483" r="87" fill="none" stroke="#fb923c" stroke-opacity="0.32" stroke-width="3.7"/><circle cx="899" cy="315" r="123" fill="none" stroke="#fb923c" stroke-opacity="0.13" stroke-width="3.7"/>
+<polyline points="640,470 664,443 688,461 712,350 736,530 760,445 784,464 808,465 832,441 856,350 880,530 904,455 928,457 952,443 976,462 1000,350 1024,530 1048,441 1072,443 1096,452 1120,464 1144,350 1168,530 1192,447" fill="none" stroke="#fb923c" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+<text x="72" y="110" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="5" fill="#fb923c">SPORTS · MLB LABOR</text>
+<text x="72" y="200" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" fill="#ffffff">MLB Lockout Begins: The</text>
+<text x="72" y="273.6" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" fill="#ffffff">Salary Cap Fight Explained</text>
+<text x="72" y="570" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">Trend<tspan fill="#fb923c">Pulse</tspan> Daily</text>
+</svg>

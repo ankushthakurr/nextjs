@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Graphic with the headline Anthropic Encryption Scare Explained and a pulse line, illustrating the November 30, 2026 post-quantum lattice cryptography findings">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#1e3a8a"/></linearGradient>
+<radialGradient id="r" cx="0.85" cy="0.3" r="0.6"><stop offset="0" stop-color="#38bdf8" stop-opacity="0.45"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<rect width="1200" height="630" fill="url(#r)"/>
+<circle cx="1148" cy="549" r="40" fill="none" stroke="#38bdf8" stroke-opacity="0.34" stroke-width="1.2"/><circle cx="1093" cy="233" r="251" fill="none" stroke="#38bdf8" stroke-opacity="0.12" stroke-width="3.4"/><circle cx="1217" cy="49" r="256" fill="none" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="2.4"/><circle cx="805" cy="622" r="88" fill="none" stroke="#38bdf8" stroke-opacity="0.24" stroke-width="2.7"/><circle cx="859" cy="425" r="136" fill="none" stroke="#38bdf8" stroke-opacity="0.34" stroke-width="1.6"/><circle cx="757" cy="523" r="123" fill="none" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="2.8"/><circle cx="850" cy="70" r="106" fill="none" stroke="#38bdf8" stroke-opacity="0.29" stroke-width="3.7"/>
+<polyline points="640,458 664,446 688,444 712,350 736,530 760,448 784,444 808,444 832,454 856,350 880,530 904,460 928,464 952,443 976,467 1000,350 1024,530 1048,470 1072,441 1096,455 1120,459 1144,350 1168,530 1192,466" fill="none" stroke="#38bdf8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+<text x="72" y="110" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="5" fill="#38bdf8">TECHNOLOGY · CYBERSECURITY</text>
+<text x="72" y="200" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" fill="#ffffff">Anthropic Encryption</text>
+<text x="72" y="273.6" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" fill="#ffffff">Scare: What Was Actually</text>
+<text x="72" y="347.2" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" fill="#ffffff">Broken</text>
+<text x="72" y="570" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">Trend<tspan fill="#38bdf8">Pulse</tspan> Daily</text>
+</svg>

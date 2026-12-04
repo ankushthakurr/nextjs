@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Soft blush and cream graphic with the headline Gwyneth Paltrow Says Goop Almost Ran Out of Money and a pulse line, representing a celebrity business story">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f0a1a"/><stop offset="1" stop-color="#9d174d"/></linearGradient>
+<radialGradient id="r" cx="0.85" cy="0.3" r="0.6"><stop offset="0" stop-color="#f472b6" stop-opacity="0.45"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<rect width="1200" height="630" fill="url(#r)"/>
+<circle cx="791" cy="624" r="217" fill="none" stroke="#f472b6" stroke-opacity="0.36" stroke-width="2.5"/><circle cx="1125" cy="50" r="105" fill="none" stroke="#f472b6" stroke-opacity="0.19" stroke-width="1.9"/><circle cx="891" cy="574" r="145" fill="none" stroke="#f472b6" stroke-opacity="0.19" stroke-width="1.4"/><circle cx="910" cy="252" r="153" fill="none" stroke="#f472b6" stroke-opacity="0.28" stroke-width="2.4"/><circle cx="961" cy="234" r="257" fill="none" stroke="#f472b6" stroke-opacity="0.20" stroke-width="2.5"/><circle cx="976" cy="424" r="216" fill="none" stroke="#f472b6" stroke-opacity="0.21" stroke-width="3.2"/><circle cx="1210" cy="554" r="225" fill="none" stroke="#f472b6" stroke-opacity="0.19" stroke-width="1.1"/>
+<polyline points="640,461 664,441 688,464 712,350 736,530 760,449 784,465 808,467 832,456 856,350 880,530 904,469 928,465 952,443 976,457 1000,350 1024,530 1048,445 1072,461 1096,456 1120,461 1144,350 1168,530 1192,452" fill="none" stroke="#f472b6" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+<text x="72" y="110" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="5" fill="#f472b6">ENTERTAINMENT · BUSINESS</text>
+<text x="72" y="200" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" fill="#ffffff">Gwyneth Paltrow Says Goop</text>
+<text x="72" y="273.6" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" fill="#ffffff">Almost Ran Out of Money</text>
+<text x="72" y="570" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">Trend<tspan fill="#f472b6">Pulse</tspan> Daily</text>
+</svg>

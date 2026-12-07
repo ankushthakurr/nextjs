@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Warm red and gold graphic with the headline Taylor Swift's Toy Story 5 Song Explained and a pulse line, representing a music and movie awards explainer">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f0a1a"/><stop offset="1" stop-color="#9d174d"/></linearGradient>
+<radialGradient id="r" cx="0.85" cy="0.3" r="0.6"><stop offset="0" stop-color="#f472b6" stop-opacity="0.45"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<rect width="1200" height="630" fill="url(#r)"/>
+<circle cx="993" cy="606" r="179" fill="none" stroke="#f472b6" stroke-opacity="0.27" stroke-width="1.8"/><circle cx="852" cy="604" r="48" fill="none" stroke="#f472b6" stroke-opacity="0.26" stroke-width="2.9"/><circle cx="820" cy="57" r="222" fill="none" stroke="#f472b6" stroke-opacity="0.34" stroke-width="3.6"/><circle cx="1058" cy="119" r="90" fill="none" stroke="#f472b6" stroke-opacity="0.12" stroke-width="1.7"/><circle cx="1139" cy="442" r="146" fill="none" stroke="#f472b6" stroke-opacity="0.29" stroke-width="2.0"/><circle cx="1179" cy="193" r="137" fill="none" stroke="#f472b6" stroke-opacity="0.16" stroke-width="3.6"/><circle cx="1075" cy="368" r="87" fill="none" stroke="#f472b6" stroke-opacity="0.33" stroke-width="3.8"/>
+<polyline points="640,446 664,441 688,463 712,350 736,530 760,454 784,448 808,453 832,455 856,350 880,530 904,458 928,467 952,455 976,464 1000,350 1024,530 1048,468 1072,441 1096,449 1120,443 1144,350 1168,530 1192,463" fill="none" stroke="#f472b6" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+<text x="72" y="110" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="5" fill="#f472b6">ENTERTAINMENT · MUSIC</text>
+<text x="72" y="200" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" fill="#ffffff">Taylor Swift's Toy Story 5</text>
+<text x="72" y="273.6" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" fill="#ffffff">Song: Meaning and Oscar</text>
+<text x="72" y="347.2" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" fill="#ffffff">Race</text>
+<text x="72" y="570" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">Trend<tspan fill="#f472b6">Pulse</tspan> Daily</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Dark graphic with the headline Game Awards 2026 Winners and a pulse line, representing GTA 6's Game of the Year win and the show's biggest trailer reveals">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#1e3a8a"/></linearGradient>
+<radialGradient id="r" cx="0.85" cy="0.3" r="0.6"><stop offset="0" stop-color="#38bdf8" stop-opacity="0.45"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<rect width="1200" height="630" fill="url(#r)"/>
+<circle cx="770" cy="172" r="60" fill="none" stroke="#38bdf8" stroke-opacity="0.13" stroke-width="2.8"/><circle cx="1065" cy="526" r="239" fill="none" stroke="#38bdf8" stroke-opacity="0.30" stroke-width="1.6"/><circle cx="1047" cy="342" r="120" fill="none" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1.5"/><circle cx="1155" cy="464" r="85" fill="none" stroke="#38bdf8" stroke-opacity="0.18" stroke-width="3.7"/><circle cx="765" cy="595" r="103" fill="none" stroke="#38bdf8" stroke-opacity="0.36" stroke-width="3.7"/><circle cx="763" cy="280" r="102" fill="none" stroke="#38bdf8" stroke-opacity="0.29" stroke-width="1.8"/><circle cx="721" cy="343" r="75" fill="none" stroke="#38bdf8" stroke-opacity="0.21" stroke-width="3.5"/>
+<polyline points="640,450 664,454 688,454 712,350 736,530 760,450 784,441 808,450 832,462 856,350 880,530 904,460 928,462 952,453 976,461 1000,350 1024,530 1048,460 1072,455 1096,446 1120,450 1144,350 1168,530 1192,469" fill="none" stroke="#38bdf8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+<text x="72" y="110" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="5" fill="#38bdf8">TECH · GAMING</text>
+<text x="72" y="200" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" fill="#ffffff">Game Awards 2026: GTA 6</text>
+<text x="72" y="273.6" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" fill="#ffffff">Wins Game of the Year</text>
+<text x="72" y="570" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">Trend<tspan fill="#38bdf8">Pulse</tspan> Daily</text>
+</svg>

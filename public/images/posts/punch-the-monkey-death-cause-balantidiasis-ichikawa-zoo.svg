@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Deep blue graphic with the headline Punch the Monkey, 2025 to 2026: What Happened at Ichikawa Zoo, representing a world news explainer about the viral Japanese macaque">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1720"/><stop offset="1" stop-color="#1e40af"/></linearGradient>
+<radialGradient id="r" cx="0.85" cy="0.3" r="0.6"><stop offset="0" stop-color="#93c5fd" stop-opacity="0.45"/><stop offset="1" stop-color="#93c5fd" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<rect width="1200" height="630" fill="url(#r)"/>
+<circle cx="944" cy="332" r="71" fill="none" stroke="#93c5fd" stroke-opacity="0.32" stroke-width="3.0"/><circle cx="980" cy="581" r="207" fill="none" stroke="#93c5fd" stroke-opacity="0.25" stroke-width="1.2"/><circle cx="1060" cy="154" r="147" fill="none" stroke="#93c5fd" stroke-opacity="0.32" stroke-width="2.9"/><circle cx="1118" cy="597" r="176" fill="none" stroke="#93c5fd" stroke-opacity="0.33" stroke-width="4.0"/><circle cx="916" cy="165" r="197" fill="none" stroke="#93c5fd" stroke-opacity="0.28" stroke-width="2.6"/><circle cx="993" cy="318" r="198" fill="none" stroke="#93c5fd" stroke-opacity="0.26" stroke-width="3.2"/><circle cx="864" cy="605" r="172" fill="none" stroke="#93c5fd" stroke-opacity="0.19" stroke-width="1.0"/>
+<polyline points="640,447 664,443 688,440 712,350 736,530 760,453 784,457 808,458 832,452 856,350 880,530 904,444 928,444 952,463 976,441 1000,350 1024,530 1048,449 1072,468 1096,462 1120,450 1144,350 1168,530 1192,460" fill="none" stroke="#93c5fd" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+<text x="72" y="110" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="5" fill="#93c5fd">WORLD · JAPAN</text>
+<text x="72" y="200" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" fill="#ffffff">Punch the Monkey,</text>
+<text x="72" y="273.6" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" fill="#ffffff">2025-2026: What Happened</text>
+<text x="72" y="347.2" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" fill="#ffffff">at Ichikawa Zoo</text>
+<text x="72" y="570" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">Trend<tspan fill="#93c5fd">Pulse</tspan> Daily</text>
+</svg>

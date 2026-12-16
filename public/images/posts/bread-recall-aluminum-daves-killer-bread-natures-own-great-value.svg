@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Warm-toned graphic with the headline Bread Recall: Which Loaves Have Aluminum Fragments, representing a health explainer about the December 2026 Flowers Foods recall">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1f1e"/><stop offset="1" stop-color="#115e59"/></linearGradient>
+<radialGradient id="r" cx="0.85" cy="0.3" r="0.6"><stop offset="0" stop-color="#2dd4bf" stop-opacity="0.45"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<rect width="1200" height="630" fill="url(#r)"/>
+<circle cx="889" cy="314" r="176" fill="none" stroke="#2dd4bf" stroke-opacity="0.37" stroke-width="1.4"/><circle cx="992" cy="138" r="241" fill="none" stroke="#2dd4bf" stroke-opacity="0.34" stroke-width="3.0"/><circle cx="1195" cy="590" r="136" fill="none" stroke="#2dd4bf" stroke-opacity="0.26" stroke-width="1.0"/><circle cx="839" cy="463" r="65" fill="none" stroke="#2dd4bf" stroke-opacity="0.14" stroke-width="1.6"/><circle cx="1131" cy="397" r="159" fill="none" stroke="#2dd4bf" stroke-opacity="0.17" stroke-width="3.9"/><circle cx="1010" cy="388" r="231" fill="none" stroke="#2dd4bf" stroke-opacity="0.24" stroke-width="3.9"/><circle cx="1003" cy="105" r="73" fill="none" stroke="#2dd4bf" stroke-opacity="0.28" stroke-width="3.7"/>
+<polyline points="640,453 664,454 688,456 712,350 736,530 760,448 784,468 808,465 832,454 856,350 880,530 904,445 928,447 952,466 976,459 1000,350 1024,530 1048,467 1072,448 1096,452 1120,441 1144,350 1168,530 1192,457" fill="none" stroke="#2dd4bf" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+<text x="72" y="110" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="5" fill="#2dd4bf">HEALTH · FOOD SAFETY</text>
+<text x="72" y="200" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" fill="#ffffff">Bread Recall: Which Loaves</text>
+<text x="72" y="273.6" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" fill="#ffffff">May Contain Aluminum</text>
+<text x="72" y="347.2" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" fill="#ffffff">Fragments</text>
+<text x="72" y="570" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">Trend<tspan fill="#2dd4bf">Pulse</tspan> Daily</text>
+</svg>

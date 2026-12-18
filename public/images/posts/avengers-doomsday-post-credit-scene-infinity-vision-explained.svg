@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Graphic with the headline Avengers: Doomsday post-credit scene explained and a pulse line, illustrating the guide to the film's credit scenes and Infinity Vision screenings">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f0a1a"/><stop offset="1" stop-color="#9d174d"/></linearGradient>
+<radialGradient id="r" cx="0.85" cy="0.3" r="0.6"><stop offset="0" stop-color="#f472b6" stop-opacity="0.45"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<rect width="1200" height="630" fill="url(#r)"/>
+<circle cx="786" cy="493" r="110" fill="none" stroke="#f472b6" stroke-opacity="0.17" stroke-width="2.8"/><circle cx="726" cy="180" r="56" fill="none" stroke="#f472b6" stroke-opacity="0.21" stroke-width="3.7"/><circle cx="924" cy="536" r="59" fill="none" stroke="#f472b6" stroke-opacity="0.33" stroke-width="3.9"/><circle cx="918" cy="585" r="133" fill="none" stroke="#f472b6" stroke-opacity="0.20" stroke-width="1.4"/><circle cx="976" cy="292" r="226" fill="none" stroke="#f472b6" stroke-opacity="0.29" stroke-width="2.4"/><circle cx="1154" cy="489" r="41" fill="none" stroke="#f472b6" stroke-opacity="0.22" stroke-width="2.8"/><circle cx="964" cy="505" r="221" fill="none" stroke="#f472b6" stroke-opacity="0.30" stroke-width="1.5"/>
+<polyline points="640,451 664,456 688,447 712,350 736,530 760,461 784,441 808,441 832,468 856,350 880,530 904,458 928,463 952,444 976,442 1000,350 1024,530 1048,445 1072,449 1096,454 1120,446 1144,350 1168,530 1192,446" fill="none" stroke="#f472b6" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+<text x="72" y="110" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="5" fill="#f472b6">ENTERTAINMENT · MOVIES</text>
+<text x="72" y="200" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" fill="#ffffff">Avengers: Doomsday</text>
+<text x="72" y="273.6" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" fill="#ffffff">Post-Credit Scene: Who</text>
+<text x="72" y="347.2" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" fill="#ffffff">Gets to See It</text>
+<text x="72" y="570" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">Trend<tspan fill="#f472b6">Pulse</tspan> Daily</text>
+</svg>

@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { site, categories } from '@/lib/site';
+import { Analytics } from '@vercel/analytics/next';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -12,6 +13,12 @@ export const metadata: Metadata = {
   openGraph: { type: 'website', siteName: site.name, locale: site.locale, url: site.url },
   twitter: { card: 'summary_large_image' },
   robots: { index: true, follow: true, 'max-image-preview': 'large' } as Metadata['robots'],
+  verification: {
+    google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || undefined,
+    other: process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION
+      ? { 'msvalidate.01': process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION }
+      : undefined,
+  },
 };
 
 const nav = ['technology', 'business', 'science', 'health', 'entertainment', 'sports'];
@@ -47,6 +54,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <div className="wrap">
             <div>
               <Link href="/about">About</Link>
+              <Link href="/contact">Contact</Link>
+              <Link href="/privacy">Privacy</Link>
+              <Link href="/terms">Terms</Link>
               <Link href="/feed.xml">RSS</Link>
               <Link href="/sitemap.xml">Sitemap</Link>
             </div>
@@ -54,6 +64,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </div>
         </footer>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(orgLd) }} />
+        <Analytics />
       </body>
     </html>
   );

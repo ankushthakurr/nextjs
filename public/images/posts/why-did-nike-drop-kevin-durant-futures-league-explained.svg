@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Graphic with the headline Nike Ends Kevin Durant's Lifetime Deal and a pulse line, illustrating the split over the Futures League youth basketball circuit">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1c0f08"/><stop offset="1" stop-color="#9a3412"/></linearGradient>
+<radialGradient id="r" cx="0.85" cy="0.3" r="0.6"><stop offset="0" stop-color="#fb923c" stop-opacity="0.45"/><stop offset="1" stop-color="#fb923c" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<rect width="1200" height="630" fill="url(#r)"/>
+<circle cx="834" cy="440" r="151" fill="none" stroke="#fb923c" stroke-opacity="0.34" stroke-width="3.8"/><circle cx="978" cy="627" r="180" fill="none" stroke="#fb923c" stroke-opacity="0.18" stroke-width="2.0"/><circle cx="969" cy="353" r="201" fill="none" stroke="#fb923c" stroke-opacity="0.20" stroke-width="2.8"/><circle cx="806" cy="51" r="49" fill="none" stroke="#fb923c" stroke-opacity="0.19" stroke-width="4.0"/><circle cx="1019" cy="124" r="203" fill="none" stroke="#fb923c" stroke-opacity="0.12" stroke-width="2.3"/><circle cx="967" cy="222" r="204" fill="none" stroke="#fb923c" stroke-opacity="0.24" stroke-width="2.2"/><circle cx="1119" cy="300" r="156" fill="none" stroke="#fb923c" stroke-opacity="0.25" stroke-width="1.8"/>
+<polyline points="640,458 664,462 688,444 712,350 736,530 760,468 784,445 808,443 832,440 856,350 880,530 904,459 928,464 952,448 976,448 1000,350 1024,530 1048,455 1072,452 1096,453 1120,453 1144,350 1168,530 1192,449" fill="none" stroke="#fb923c" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+<text x="72" y="110" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="5" fill="#fb923c">SPORTS · NBA BUSINESS</text>
+<text x="72" y="200" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" fill="#ffffff">Nike Ends Kevin Durant's</text>
+<text x="72" y="273.6" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" fill="#ffffff">Lifetime Deal</text>
+<text x="72" y="570" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">Trend<tspan fill="#fb923c">Pulse</tspan> Daily</text>
+</svg>

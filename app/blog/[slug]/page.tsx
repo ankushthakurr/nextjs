@@ -39,7 +39,9 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
 export default async function PostPage({ params }: Params) {
   const post = await getPost((await params).slug);
   if (!post) notFound();
-  const related = getRelated(post);
+  const related = getRelated(post, 6);
+  const latest = getAllPosts().filter((p) => p.slug !== post.slug).slice(0, 5);
+  const enc = encodeURIComponent;
   const url = `${site.url}/blog/${post.slug}`;
   const catName = categories[post.category] ?? post.category;
 
@@ -103,6 +105,14 @@ export default async function PostPage({ params }: Params) {
             {post.imageCredit && <figcaption>{post.imageCredit}</figcaption>}
           </figure>
           <div className="prose" dangerouslySetInnerHTML={{ __html: post.html }} />
+          <div className="share" aria-label="Share this story">
+            <span>Share:</span>
+            <a href={`https://twitter.com/intent/tweet?url=${enc(url)}&text=${enc(post.metaTitle)}`} target="_blank" rel="noopener">X</a>
+            <a href={`https://www.facebook.com/sharer/sharer.php?u=${enc(url)}`} target="_blank" rel="noopener">Facebook</a>
+            <a href={`https://www.reddit.com/submit?url=${enc(url)}&title=${enc(post.title)}`} target="_blank" rel="noopener">Reddit</a>
+            <a href={`https://wa.me/?text=${enc(post.metaTitle + ' ' + url)}`} target="_blank" rel="noopener">WhatsApp</a>
+            <a href={`mailto:?subject=${enc(post.metaTitle)}&body=${enc(url)}`}>Email</a>
+          </div>
 
           {post.faq.length > 0 && (
             <section className="faq">
@@ -147,6 +157,18 @@ export default async function PostPage({ params }: Params) {
                 {post.headings.map((h) => (
                   <li key={h.id}>
                     <a href={`#${h.id}`}>{h.text}</a>
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
+          {latest.length > 0 && (
+            <>
+              <h4 style={{ marginTop: 28 }}>Latest stories</h4>
+              <ul className="toc">
+                {latest.map((p) => (
+                  <li key={p.slug}>
+                    <Link href={`/blog/${p.slug}`}>{p.title}</Link>
                   </li>
                 ))}
               </ul>

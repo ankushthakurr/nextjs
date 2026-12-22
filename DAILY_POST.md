@@ -1,7 +1,23 @@
 # Daily post playbook
 
-This is the exact procedure the daily scheduled agent follows to publish one post.
-Pushing to `main` deploys the site on Vercel automatically.
+This is the exact procedure the daily scheduled agent follows.
+**Goal: 3-4 posts per day** (raised 2026-12-22 to grow U.S. search traffic). Repeat steps 2-7 for each post,
+then publish them together in step 8 (one commit per post is fine, one deploy at the end).
+Pushing to `main` does NOT auto-deploy; deploy with step 8.
+
+## 0. Daily traffic routine (do every run, before writing)
+1. **Pick 3-4 topics, not 1.** Mix: 1-2 breaking/high-volume trends (fast traffic, Google News/Discover) and
+   1-2 "evergreen-ish" explainers people keep searching for weeks (how to, when is, what is, schedule, eligibility,
+   how to watch, release date). Spread across at least 2 categories.
+2. **Write fast on breaking topics.** Trends rising in the last 4-12 hours with few in-depth explainers win most.
+   Prefer a topic where the top results are thin news briefs and a full explainer adds value.
+3. **Refresh one older post** when its story has moved (verdict, vote result, new date, new numbers):
+   add a short dated update section near the top, set `updated:` in frontmatter to now, add new sources.
+   Fresh `updated` dates help the post re-rank. Candidates are in project memory ("follow-up" notes).
+4. **Internal links:** every new post links to 2+ related older posts, and when a new post continues an older story,
+   also add a link from the older post to the new one (and set its `updated`).
+5. Bing/IndexNow is pinged automatically by `.github/workflows/indexnow.yml` when posts land on `main`.
+   The Google News sitemap (`/news-sitemap.xml`) lists the last 48 hours of posts automatically.
 
 ## 1. Sync
 ```
@@ -12,9 +28,11 @@ git checkout main && git pull origin main && npm ci
 1. Fetch Google Trends daily RSS with Firecrawl (direct curl is blocked in the cloud sandbox):
    `firecrawl_scrape` url `https://trends.google.com/trending/rss?geo=US`, formats `["rawHtml"]`, `maxAge: 0`.
    Each `<item>` has the search term, `ht:approx_traffic`, and 1-3 related news headlines and URLs.
+   A fuller 24h list with volumes: Alexandria `firecrawl-trends` capability `trends/trending_now` (data at
+   `.data.alexandria[0].data.trends`; the result is big, jq it from the saved file).
 2. Cross-check with `firecrawl_search` (sources `["news"]`, `tbs: "qdr:d"`) for the strongest 3-4 candidates.
 3. List `content/posts/` and skip anything already covered in the last 14 days (unless there is a major new development, then write a fresh angle).
-4. Pick ONE topic using this priority:
+4. Pick 3-4 topics (see step 0) using this priority:
    - Highest traffic that also has lasting search interest (people will still search it next week).
    - At least 2 reputable sources (major outlets, official sites, league/team/government pages).
    - Prefer a mix of categories across the week (check the last 5 posts' categories).

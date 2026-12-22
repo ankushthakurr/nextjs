@@ -5,6 +5,7 @@ export const site = {
     'TrendPulse Daily publishes in-depth, fact-checked articles every day on the topics people are searching for most, across news, sports, tech, health and entertainment, with sources, context and what it means for you.',
   url: (process.env.NEXT_PUBLIC_SITE_URL || 'https://trendpulse-daily-blue.vercel.app').replace(/\/$/, ''),
   author: 'TrendPulse Editorial',
+  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || '',
   locale: 'en_US',
 };
 

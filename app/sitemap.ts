@@ -7,7 +7,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const latest = posts[0]?.date ?? new Date().toISOString();
   return [
     { url: site.url, lastModified: latest, changeFrequency: 'daily', priority: 1 },
-    { url: `${site.url}/about`, changeFrequency: 'yearly', priority: 0.3 },
+    ...['about', 'contact', 'privacy', 'terms'].map((pg) => ({
+      url: `${site.url}/${pg}`,
+      changeFrequency: 'yearly' as const,
+      priority: 0.3,
+    })),
     ...Object.keys(categories).map((c) => ({
       url: `${site.url}/category/${c}`,
       lastModified: latest,
